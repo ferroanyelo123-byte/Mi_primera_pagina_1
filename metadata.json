@@ -1,0 +1,8 @@
+
+{
+  "name": "Visual Impact AI Studio",
+  "description": "Professional graphic design services specializing in educational social media content, powered by advanced AI image editing tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
